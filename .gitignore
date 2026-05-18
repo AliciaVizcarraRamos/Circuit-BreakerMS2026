@@ -1,0 +1,28 @@
+# Maven / Spring Boot
+target/
+**/target/
+build/
+**/build/
+.mvn/wrapper/maven-wrapper.jar
+
+# Logs
+logs/
+**/*.log
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# Environment
+.env
+.env.*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Generated
+HELP.md
